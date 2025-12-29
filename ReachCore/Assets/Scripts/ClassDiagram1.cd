@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GameManager">
+    <Position X="11" Y="2" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AgQAAAAAACAAAQgAAAIAAAhAAAAAAAADAAAACQBAAQA=</HashCode>
+      <FileName>Assets\Scripts\gameManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UnityEngine.MonoBehaviour" Collapsed="true">
+    <Position X="17.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Finish">
+    <Position X="13.75" Y="2" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Finish.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ControlCheck">
+    <Position X="8.5" Y="2" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAQAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAEA=</HashCode>
+      <FileName>Assets\Scripts\ControlCheck.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CameraZoom">
+    <Position X="18.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAQABEAAECAAAAAAAAAAAAAAAAAAAAAAAAQAAACAAAA=</HashCode>
+      <FileName>Assets\Scripts\CameraZoom.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Camera">
+    <Position X="6.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAiAA=</HashCode>
+      <FileName>Assets\Scripts\Camera.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="audioManager">
+    <Position X="3.75" Y="2" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>BAgBACAAAKEAAABCAAAAAFAAQADAAgAAQGECgEAgAEA=</HashCode>
+      <FileName>Assets\Scripts\audioManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="LevelDown">
+    <Position X="28" Y="2" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Level.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Level">
+    <Position X="20.75" Y="2" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\LevelDown.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MainMenu">
+    <Position X="16.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAEAAAAAAAABAAAAAAAAAAQAAAAAAAAAAAgAAAA=</HashCode>
+      <FileName>Assets\Scripts\MainMenu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Obstacle">
+    <Position X="25.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAACAAgDAAAAAAAAAAAACAAAAAAAABAAABAAA=</HashCode>
+      <FileName>Assets\Scripts\Obstacle.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PlayerController">
+    <Position X="23.25" Y="2" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>BBYAEACAIiAAiEREEAAAIAgAAEAAAAIAAAAQQBAAAQI=</HashCode>
+      <FileName>Assets\Scripts\playerController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Settings">
+    <Position X="30.5" Y="2" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAAAAAAAQAAgAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\settings.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UISwitcher.UISwitcher" Collapsed="true">
+    <Position X="33.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQIAAIAQAgAAAEACAAAAgAgAEADAAAAAADA=</HashCode>
+      <FileName>Assets\Scripts\UISwitcher.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

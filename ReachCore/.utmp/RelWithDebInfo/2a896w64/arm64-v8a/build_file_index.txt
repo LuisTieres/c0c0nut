@@ -1,0 +1,3 @@
+C:\Users\yildirimyal\GyroGame\c0c0nut\c0c0nut\ReachCore\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\yildirimyal\GyroGame\c0c0nut\c0c0nut\ReachCore\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\FramePacing\CMakeLists.txt
+C:\Users\yildirimyal\GyroGame\c0c0nut\c0c0nut\ReachCore\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

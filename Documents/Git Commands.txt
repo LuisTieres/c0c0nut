@@ -1,0 +1,15 @@
+GIT KOMENTOJA:
+git clone  // clones the project to the pc using the https
+cd  // use tab to make the name go faster there
+clear // clears git history
+start . // opens project folder
+git status // shows project status
+git pull // pulls changes to computer
+git add  // update what is committed, only a specific file
+OR
+git add . // adds everything to the commit
+git restore  // discard changes in working directory
+git commit -m "viesti" // commit with message
+git push // push commits to REPO
+If you type git commit and end up in VIM mode
+-> press esc, press shift and type ":", type "wq"
